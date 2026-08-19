@@ -32,17 +32,9 @@
 		<div class="container">
 			<div class="menu">
 				<!-- desktop navbar -->
-				<nav class="desktop-nav">
-					<ul class="first-level">
-						<li><a href="#contact">Կապ մեզ հետ</a></li>
-					</ul>
+				<nav style="margin-top:15px">
+                    <a href="#contact">Կապ մեզ հետ</a>
 				</nav>
-
-				<!-- mobile navbar -->
-				<nav class="mobile-nav"></nav>
-				<div class="menu-icon">
-					<a href="#contact">Կապ մեզ հետ</a>
-				</div>
 
 			</div>
 		</div>
