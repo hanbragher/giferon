@@ -215,7 +215,7 @@
 		<div class="container">
 			<div class="col-md-12 col-sm-12" style="text-align:right">
 				<div class="row">
-                    <a href="tel:+37433336277"> +374 33 33 82 77 </a>
+                    <a href="tel:+37433338277"> +374 33 33 82 77 </a>
 				</div>
 			</div>
 		</div>
