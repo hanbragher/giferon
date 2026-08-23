@@ -119,11 +119,16 @@
                                     'kids' =>'Մանկական',
                                     'knunq' =>'Կնունք',
                                     'personal' =>'Անհատական',
+                                    'card' =>'Քարտեր',
                                 ];
                             foreach ($categories as $category){
                                 echo '<li><a href="" data-filter=".'.$category.'">'.$get_names[$category].'</a></li>';
                             }
+
+                            echo '<li><a href="" data-filter=".card">'.$get_names['card'].'</a></li>';
                             ?>
+
+
 						</ul>
 					</nav>
 				</div>
@@ -153,6 +158,24 @@
 
                         };
                     };
+
+                    $cards = array_diff(scandir('portfolio/card/'), array('..', '.'));
+
+                    foreach($cards as $card){
+
+                        echo '<div class="col-md-4 card">
+                                <a href="portfolio/card/'.$card.'" class="portfolio_item work-grid portfolio-lightbox">
+                                    <img src="portfolio/card/'.$card.'" alt="image">
+                                    <div class="portfolio_item_hover">
+                                        <div class="item_info">
+                                            <span>Giferon</span>
+                                            <em>'.$get_names['card'].'</em>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>';
+
+                    };
                     ?>
 
 				</div>
@@ -173,7 +196,7 @@
 		</div>
 
 		<div class="container">
-			<div class="col-md-3 col-sm-12">
+			<div class="col-md-4 col-sm-12">
 				<div class="row">
 					<span class="white-text montserrat-text uppercase" style="font-size:15px;display:block;">
 						Մենք facebook-ում
@@ -181,7 +204,7 @@
 					<a href="https://www.facebook.com/giferon" class="btn white" style="margin-top:30px"><span><i class="icon ion-social-facebook"></i> facebook</span></a>
 				</div>
 			</div>
-			<div class="col-md-3 col-sm-12">
+			<div class="col-md-4 col-sm-12">
 				<div class="row">
 					<span class="white-text montserrat-text uppercase" style="font-size:15px;display:block;">
 						Մենք instagram-ում
@@ -189,7 +212,7 @@
 					<a href="https://www.instagram.com/giferon_art/" class="btn white" style="margin-top:30px"><span><i class="icon ion-social-instagram"></i> instagram</span></a>
 				</div>
 			</div>
-			<div class="col-md-3 col-sm-12">
+			<div class="col-md-4 col-sm-12">
 				<div class="row">
 					<span class="white-text montserrat-text uppercase" style="font-size:15px;display:block;">
 						giferonart@gmail.com
@@ -197,15 +220,6 @@
 					<a href="mailto:giferonart@gmail.com" class="btn white" style="margin-top:30px"><span><i class="icon ion-email"></i> email</span></a>
 				</div>
 			</div>
-			<div class="col-md-3 col-sm-12">
-				<div class="row">
-					<span class="white-text montserrat-text uppercase" style="font-size:15px;display:block;">
-						Մենք youtube-ում
-					</span>
-					<a href="#" class="btn white" style="margin-top:30px"><span><i class="icon ion-social-youtube"></i> youtube</span></a>
-				</div>
-			</div>
-
 		</div>
 	</section>
 
